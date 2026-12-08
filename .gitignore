@@ -1,0 +1,11 @@
+.cache/neocmakelsp/
+.zed/
+_deps/
+build/
+CMakeFiles/
+Christmas
+cmake_install.cmake
+CMakeCache.txt
+CPackConfig.cmake
+CPackSourceConfig.cmake
+Makefile
