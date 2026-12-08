@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Christmas.dir/src/main.cpp.o CMakeFiles/Christmas.dir/src/led.cpp.o -o Christmas  /usr/lib/aarch64-linux-gnu/libssl.so /usr/lib/aarch64-linux-gnu/libcrypto.so 
