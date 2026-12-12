@@ -1,10 +1,13 @@
 #include <vector>
+#include <cstdint>
 #include <nlohmann/json.hpp>
 
-struct Fade{
-    bool state;
-    bool ramp;
+struct RGB {
+    uint8_t r;
+    uint8_t g;
+    uint8_t b;
 };
+
 struct Luminance{
     int current;
     int min;
@@ -15,14 +18,25 @@ struct Hue{
     int currentColor;
 
 };
+
+struct fadeStruct{
+    bool direction;
+    int type;
+    int ramp;
+};
+
 class Led{
     public:
+        RGB hex;
     Hue hue;
-    nlohmann::json json;
         int saturation;
         Luminance luminance;
-        Fade fade;
+        fadeStruct fade;
         void process();
         Led();
+        Led(nlohmann::json input);
+        Led(std::string input);
+
+        void hueShift();
 }
 ;

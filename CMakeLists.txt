@@ -14,7 +14,7 @@ FetchContent_MakeAvailable(httplib)
 FetchContent_Declare(json URL
 https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz)
 FetchContent_MakeAvailable(json)
-add_executable(Christmas src/main.cpp src/led.cpp)
+add_executable(Christmas src/main.cpp src/led.cpp src/ws2812.cpp )
 target_link_libraries(Christmas PRIVATE httplib::httplib
-nlohmann_json::nlohmann_json)
+nlohmann_json::nlohmann_json ws2811)
 target_include_directories(Christmas PRIVATE include)
